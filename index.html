@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentResourceHub | Study Smarter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>📚 StudentResourceHub</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Your Knowledge, One Place.</h1>
+        <p>Discover notes, past papers and study materials shared by students.</p>
+
+        <input type="text" id="searchInput"
+        placeholder="Search notes, subjects or past papers...">
+
+        <button onclick="searchResources()">Search Resources</button>
+    </section>
+
+    <section class="resources" id="resources">
+        <h2>Explore Study Resources</h2>
+
+        <div class="resource-container">
+
+            <div class="card">
+                <h3>📖 Lecture Notes</h3>
+                <p>Find and explore university lecture notes.</p>
+                <a href="#resources">Explore Notes</a>
+            </div>
+
+            <div class="card">
+                <h3>📝 Past Papers</h3>
+                <p>Prepare for exams with previous papers.</p>
+                <a href="#resources">View Papers</a>
+            </div>
+
+            <div class="card">
+                <h3>📂 Study Materials</h3>
+                <p>Access useful academic learning materials.</p>
+                <a href="#resources">Explore Materials</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About StudentResourceHub</h2>
+        <p>
+            StudentResourceHub is an open-source platform
+            helping university students share and access
+            educational resources in one place.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 StudentResourceHub | Made for Students ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
