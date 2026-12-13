@@ -1,0 +1,263 @@
+
+/* =================================
+   StudentResourceHub - Main Styling
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+
+header {
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    color: #2563eb;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #2563eb;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 480px;
+    padding: 110px 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(
+        135deg,
+        #1e3a8a,
+        #2563eb,
+        #6366f1
+    );
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 18px;
+    font-weight: 800;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 35px;
+    color: #e0e7ff;
+}
+
+.hero input {
+    width: 450px;
+    max-width: 90%;
+    padding: 16px 20px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    margin-right: 8px;
+}
+
+.hero button {
+    padding: 16px 25px;
+    background: #fbbf24;
+    color: #1e293b;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #f59e0b;
+    transform: translateY(-2px);
+}
+
+/* RESOURCES SECTION */
+
+.resources {
+    max-width: 1200px;
+    margin: auto;
+    padding: 75px 25px;
+    text-align: center;
+}
+
+.resources h2 {
+    font-size: 34px;
+    margin-bottom: 40px;
+    color: #1e3a8a;
+}
+
+.resource-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+    border: 1px solid #e2e8f0;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(37, 99, 235, 0.13);
+}
+
+.card h3 {
+    font-size: 23px;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #64748b;
+    margin-bottom: 22px;
+}
+
+.card a {
+    display: inline-block;
+    text-decoration: none;
+    background: #2563eb;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 7px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    background: #1e40af;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    background: #eaf0ff;
+    text-align: center;
+    padding: 70px 25px;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #475569;
+    font-size: 17px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar h2 {
+        font-size: 22px;
+    }
+
+    .hero {
+        padding: 80px 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero input {
+        width: 100%;
+        margin: 0 0 15px;
+    }
+
+    .hero button {
+        width: 100%;
+    }
+
+    .resource-container {
+        grid-template-columns: 1fr;
+    }
+
+    .resources h2 {
+        font-size: 28px;
+    }
+}
